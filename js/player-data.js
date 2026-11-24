@@ -2299,8 +2299,8 @@ const PLAYERS_DATA = [
     "id": "fp_19252",
     "name": "Brandon Aiyuk",
     "position": "WR",
-    "team": "SF",
-    "bye_week": "8",
+    "team": "FA",
+    "bye_week": "-",
     "adp": 304.0
   },
   {

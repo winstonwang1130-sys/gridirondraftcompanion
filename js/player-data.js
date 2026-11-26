@@ -1347,8 +1347,8 @@ const PLAYERS_DATA = [
     "id": "fp_9001",
     "name": "Aaron Rodgers",
     "position": "QB",
-    "team": "PIT",
-    "bye_week": "9",
+    "team": "FA",
+    "bye_week": "-",
     "adp": 180.3
   },
   {
@@ -2299,8 +2299,8 @@ const PLAYERS_DATA = [
     "id": "fp_19252",
     "name": "Brandon Aiyuk",
     "position": "WR",
-    "team": "FA",
-    "bye_week": "-",
+    "team": "WAS",
+    "bye_week": "7",
     "adp": 304.0
   },
   {

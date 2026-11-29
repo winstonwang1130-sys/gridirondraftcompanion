@@ -1667,8 +1667,8 @@ const PLAYERS_DATA = [
     "id": "fp_19198",
     "name": "Tua Tagovailoa",
     "position": "QB",
-    "team": "ATL",
-    "bye_week": "11",
+    "team": "FA",
+    "bye_week": "-",
     "adp": 242.0
   },
   {

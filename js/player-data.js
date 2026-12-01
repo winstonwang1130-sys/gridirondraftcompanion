@@ -1363,8 +1363,8 @@ const PLAYERS_DATA = [
     "id": "fp_18232",
     "name": "Daniel Jones",
     "position": "QB",
-    "team": "FA",
-    "bye_week": "-",
+    "team": "ATL",
+    "bye_week": "11",
     "adp": 183.7
   },
   {
@@ -1555,8 +1555,8 @@ const PLAYERS_DATA = [
     "id": "fp_19590",
     "name": "Jauan Jennings",
     "position": "WR",
-    "team": "MIN",
-    "bye_week": "6",
+    "team": "FA",
+    "bye_week": "-",
     "adp": 212.5
   },
   {

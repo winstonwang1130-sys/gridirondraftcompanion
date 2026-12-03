@@ -707,8 +707,8 @@ const PLAYERS_DATA = [
     "id": "fp_19245",
     "name": "J.K. Dobbins",
     "position": "RB",
-    "team": "DEN",
-    "bye_week": "10",
+    "team": "FA",
+    "bye_week": "-",
     "adp": 87.3
   },
   {
@@ -1835,8 +1835,8 @@ const PLAYERS_DATA = [
     "id": "fp_24344",
     "name": "Jaydon Blue",
     "position": "RB",
-    "team": "PHI",
-    "bye_week": "10",
+    "team": "FA",
+    "bye_week": "-",
     "adp": 236.0
   },
   {
@@ -2363,8 +2363,8 @@ const PLAYERS_DATA = [
     "id": "fp_26384",
     "name": "Carter Bradley",
     "position": "QB",
-    "team": "FA",
-    "bye_week": "-",
+    "team": "JAC",
+    "bye_week": "7",
     "adp": 318.0
   },
   {

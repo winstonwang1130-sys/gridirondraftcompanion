@@ -1555,8 +1555,8 @@ const PLAYERS_DATA = [
     "id": "fp_19590",
     "name": "Jauan Jennings",
     "position": "WR",
-    "team": "FA",
-    "bye_week": "-",
+    "team": "WAS",
+    "bye_week": "7",
     "adp": 212.5
   },
   {
